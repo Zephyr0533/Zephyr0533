@@ -30,6 +30,7 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Shanghai
+          config_locale: zh-CN  # <--- 加上这一行，强制使用简体中文
           plugin_calendar: yes
           plugin_calendar_limit: 1
           plugin_code: yes
