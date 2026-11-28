@@ -31,7 +31,7 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Shanghai
           plugin_16personalities: yes
-          plugin_16personalities_url: ${{ secrets.SIXTEEN_PERSONALITIES_URL }}
+          plugin_16personalities_url: https://www.16personalities.com/profiles/738a7718e8b89
           plugin_16personalities_scores: yes
           plugin_16personalities_sections: personality
           plugin_calendar: yes
